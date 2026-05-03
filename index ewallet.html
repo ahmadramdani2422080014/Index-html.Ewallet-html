@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>E-Wallet - </title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #c8102e, #ff4d4d);
+        }
+
+        h2 {
+            text-align: center;
+            color: white;
+            margin-top: 20px;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        fieldset {
+            background: white;
+            border-radius: 12px;
+            margin: 15px;
+            width: 300px;
+            padding: 15px;
+            border: 2px solid #c8102e;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        legend {
+            font-weight: bold;
+            color: #c8102e;
+        }
+
+        label {
+            display: block;
+            margin-top: 8px;
+        }
+
+        input, select, button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background: #c8102e;
+            color: white;
+            border: none;
+            margin-top: 10px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #a00d25;
+        }
+    </style>
+</head>
+<body>
+
+<h2>E-Wallet  </h2>
+
+<div class="container">
+
+    <!-- LOGIN -->
+    <fieldset>
+        <legend>Login</legend>
+        <form>
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Password:</label>
+            <input type="password" required>
+
+            <button type="submit">Login</button>
+        </form>
+    </fieldset>
+
+    <!-- REGISTRASI -->
+    <fieldset>
+        <legend>Registrasi</legend>
+        <form>
+            <label>Nama:</label>
+            <input type="text" required>
+
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Password:</label>
+            <input type="password" required>
+
+            <button type="submit">Daftar</button>
+        </form>
+    </fieldset>
+
+    <!-- ISI SALDO -->
+    <fieldset>
+        <legend>Isi Saldo</legend>
+        <form>
+            <label>Jumlah:</label>
+            <input type="number" required>
+
+            <label>Metode:</label>
+            <select>
+                <option>Bank</option>
+                <option>Minimarket</option>
+            </select>
+
+            <button type="submit">Isi Saldo</button>
+        </form>
+    </fieldset>
+
+    <!-- TRANSFER -->
+    <fieldset>
+        <legend>Transfer</legend>
+        <form>
+            <label>Jenis Transfer:</label>
+            <select>
+                <option>Ke E-Wallet</option>
+                <option>Ke Bank</option>
+                <option>Ke Teman</option>
+            </select>
+
+            <label>Tujuan:</label>
+            <input type="text" required>
+
+            <label>Jumlah:</label>
+            <input type="number" required>
+
+            <button type="submit">Kirim</button>
+        </form>
+    </fieldset>
+
+    <!-- PULSA & DATA -->
+    <fieldset>
+        <legend>Pulsa & Data</legend>
+        <form>
+            <label>Nomor HP:</label>
+            <input type="text" required>
+
+            <label>Jenis:</label>
+            <select>
+                <option>Pulsa</option>
+                <option>Data</option>
+            </select>
+
+            <label>Nominal:</label>
+            <input type="number" required>
+
+            <button type="submit">Beli</button>
+        </form>
+    </fieldset>
+
+    <!-- TAGIHAN -->
+    <fieldset>
+        <legend>Tagihan</legend>
+        <form>
+            <label>Jenis Tagihan:</label>
+            <select>
+                <option>PDAM</option>
+                <option>Listrik</option>
+                <option>BPJS</option>
+            </select>
+
+            <label>ID Pelanggan:</label>
+            <input type="text" required>
+
+            <label>Jumlah Bayar:</label>
+            <input type="number" required>
+
+            <button type="submit">Bayar</button>
+        </form>
+    </fieldset>
+
+</div>
+
+</body>
+</html>
